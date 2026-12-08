@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- O "g." do ícone, recortado para a barra de notificações (o sistema usa só a forma). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp" android:height="24dp" android:viewportWidth="56" android:viewportHeight="56">
+    <group android:translateX="-26" android:translateY="-26">
+        <path android:fillColor="#FFFFFF" android:pathData="M28.08 48.1V47.07Q28.08 42.01 30.09 38.42Q32.1 34.82 35.44 32.91Q38.77 31 42.73 31Q47.13 31 49.4 32.55Q51.67 34.11 52.7 35.79H53.87V31.91H61.9V69.74Q61.9 73.05 59.96 75.02Q58.02 77 54.78 77H33.27V69.87H51.93Q53.74 69.87 53.74 67.93V59.57H52.57Q51.93 60.61 50.76 61.68Q49.59 62.75 47.65 63.46Q45.71 64.17 42.73 64.17Q38.77 64.17 35.44 62.26Q32.1 60.35 30.09 56.75Q28.08 53.16 28.08 48.1ZM45.06 57.05Q48.82 57.05 51.34 54.65Q53.87 52.25 53.87 47.91V47.26Q53.87 42.86 51.38 40.49Q48.88 38.13 45.06 38.13Q41.3 38.13 38.77 40.49Q36.25 42.86 36.25 47.26V47.91Q36.25 52.25 38.77 54.65Q41.3 57.05 45.06 57.05Z" />
+        <path android:fillColor="#FFFFFF" android:pathData="M73.79 64.95Q71.17 64.95 69.39 63.22Q67.61 61.49 67.61 58.78Q67.61 56.07 69.39 54.36Q71.17 52.64 73.79 52.64Q76.42 52.64 78.17 54.37Q79.92 56.1 79.92 58.81Q79.92 61.52 78.17 63.23Q76.42 64.95 73.79 64.95Z" />
+    </group>
+</vector>

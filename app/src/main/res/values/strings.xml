@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="marca">grana<font color="#C6F36B">.</font></string>
+    <string name="painel_descricao">Gastos do mês e investimentos, com o olho para esconder os valores.</string>
+    <string name="gastos_do_mes">Gastos do mês</string>
+    <string name="investimentos">Investimentos</string>
+    <string name="esconder_valores">Esconder valores</string>
+</resources>

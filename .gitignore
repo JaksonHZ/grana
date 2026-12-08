@@ -1,0 +1,8 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+*.apk
+# dados reais nunca vão para o git
+*.jsonl

@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Só para baixar: Selic, CDI, IPCA, poupança e dólar da API pública do Banco Central (Taxas.kt) e, com a
+         carteira na tela, as cotações do Yahoo Finance (Cotacoes.kt), que recebe só os códigos (PETR4).
+         Notificações, quantidades, valores e movimentações nunca saem do celular. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <!-- Lembrete do começo do mês e aviso de orçamento estourado, gerados no próprio aparelho. -->
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <!-- Digital ou senha do celular para abrir o app, quando ligado nos ajustes. -->
+    <uses-permission android:name="android.permission.USE_BIOMETRIC" />
+
+    <application
+        android:label="Grana"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:allowBackup="false"
+        android:dataExtractionRules="@xml/sem_backup"
+        android:theme="@android:style/Theme.Material.Light.NoActionBar">
+
+        <activity android:name=".MainActivity" android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <receiver android:name=".Painel" android:exported="false" android:label="Grana">
+            <intent-filter>
+                <action android:name="android.appwidget.action.APPWIDGET_UPDATE" />
+            </intent-filter>
+            <meta-data android:name="android.appwidget.provider" android:resource="@xml/painel_info" />
+        </receiver>
+
+        <service
+            android:name=".Coletor"
+            android:label="Grana (coletor)"
+            android:exported="true"
+            android:permission="android.permission.BIND_NOTIFICATION_LISTENER_SERVICE">
+            <intent-filter>
+                <action android:name="android.service.notification.NotificationListenerService" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>
